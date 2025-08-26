@@ -1,11 +1,18 @@
 {
   "name": "dev_journal",
   "version": "1.0.0",
-  "main": "inde.js",
+  "description": "aid to all developpers. In other words developpers log",
+  "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "bin": {
+    "my_journal": "index.js"
+  },
   "author": "",
   "license": "ISC",
-  "description": ""
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
 }
